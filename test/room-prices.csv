@@ -1,0 +1,4 @@
+type,price,nights,expectedTotal
+SINGLE,2000,3,6000
+DOUBLE,3500,2,7000
+DELUXE,6000,4,24000
